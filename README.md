@@ -38,3 +38,4 @@ There is also a `PKGBUILD` usable on distributions with pacman. Run `makepkg -si
 # dwm
 # dwm
 # dwm
+# dwm
