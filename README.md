@@ -34,3 +34,4 @@ sudo make install
 ```
 
 There is also a `PKGBUILD` usable on distributions with pacman. Run `makepkg -si` instead of `sudo make install`.
+# dwm
